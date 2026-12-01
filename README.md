@@ -14,7 +14,7 @@ The data architecture for this project follows Medallion Architecture **Bronze**
 3. **Gold Layer**: Houses business-ready data modeled into a star schema required for reporting and analytics.
 
 
-   (https://github.com/mrmuuokioko/Aruba-Data-Warehouse/blob/main/docs/data_layers.pdf)
+   ![data layers](https://github.com/mrmuuokioko/Aruba-Data-Warehouse/blob/main/docs/data_layers.pdf)
 
 ---
 ## 📖 Project Overview
