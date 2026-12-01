@@ -29,8 +29,8 @@ This project involves:
 - **[SQL Server Express](https://www.microsoft.com/en-us/sql-server/sql-server-downloads):** Lightweight server for hosting your SQL database.
 - **[SQL Server Management Studio (SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16):** GUI for managing and interacting with databases.
 - **[Git Repository](https://github.com/):** Set up a GitHub account and repository to manage, version, and collaborate on your code efficiently.
-- The SQL scripts for creating the data warehouse can be found **[here.](https://github.com/mrmuuokioko/Aruba-Data-Warehouse/tree/main/scripts)
-- **[Datasets](https://github.com/mrmuuokioko/Aruba-Data-Warehouse/tree/main/datasets)
+- The SQL scripts for creating the data warehouse can be found [**here.](https://github.com/mrmuuokioko/Aruba-Data-Warehouse/tree/main/scripts)
+- [**Datasets](https://github.com/mrmuuokioko/Aruba-Data-Warehouse/tree/main/datasets)
 
 ---
 
