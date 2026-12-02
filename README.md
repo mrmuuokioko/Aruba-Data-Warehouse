@@ -2,7 +2,7 @@
 # Aruba Data Warehouse and Analytics Project
 
 Welcome to the **Aruba Data Warehouse and Analytics Project** repository! 🚀  
-This project showcases a comprehensive data warehousing and analytics solution. It involves the development of a data warehouse and the generation of actionable insights. Designed as a portfolio project, it highlights industry best practices in data engineering and analytics.
+This project showcases a comprehensive data warehousing and analytics solution. It involves developing a data warehouse and generating actionable insights. Designed as a portfolio project, it highlights industry best practices in data engineering and analytics.
 
 ---
 ## 🏗️ Data Architecture
