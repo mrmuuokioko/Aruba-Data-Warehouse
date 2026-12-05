@@ -34,7 +34,7 @@ This project involves:
 - **[Git Repository](https://github.com/):** Set up a GitHub account and repository to manage, version, and collaborate on your code efficiently.
 - The SQL scripts for creating the data warehouse can be found [**here.**](https://github.com/mrmuuokioko/Aruba-Data-Warehouse/tree/main/scripts)
 - Download the datasets used in this project [**here.**](https://github.com/mrmuuokioko/Aruba-Data-Warehouse/tree/main/datasets)
-- Transformation data layers can be found [**here.**]()
+- Transformation data layers can be found [**here.**](https://github.com/mrmuuokioko/Aruba-Data-Warehouse/blob/main/docs/data_layers.pdf)
 
 ---
 
