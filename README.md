@@ -36,6 +36,7 @@ This project involves:
 - Download the datasets used in this project [**here.**](https://github.com/mrmuuokioko/Aruba-Data-Warehouse/tree/main/datasets)
 - Transformation data layers can be found [**here.**](https://github.com/mrmuuokioko/Aruba-Data-Warehouse/blob/main/docs/data_layers.pdf)
 - Download the data catalog [**here.**](https://github.com/mrmuuokioko/Aruba-Data-Warehouse/blob/main/docs/data_catalog)
+- Download the data quality checks [**here.**](https://github.com/mrmuuokioko/Aruba-Data-Warehouse/tree/main/tests)
 
 ---
 
